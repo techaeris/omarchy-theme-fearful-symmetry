@@ -1,0 +1,21 @@
+# Fearful Symmetry — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Fearful Symmetry" in Strata's Your Themes library.
+
+[[themes]]
+id = "fearful-symmetry"
+name = "Fearful Symmetry"
+background = "#0f1117"
+surface = "#0b0d12"
+text = "#c8cdd8"
+accent = "#6e95c9"
+danger = "#c97b84"
+muted = "#2b313e"
+highlight = "#1f2633"
+border = "#2b313e"
+dim_text = "#647084"
+syntax_keyword = "#988bb8"
+syntax_string = "#7fa88e"
+syntax_constant = "#c4a878"
+syntax_type = "#9cc4d4"
+syntax_preprocessor = "#89b4e8"

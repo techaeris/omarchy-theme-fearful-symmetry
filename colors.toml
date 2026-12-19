@@ -1,0 +1,74 @@
+# Fearful Symmetry (`fearful-symmetry`) — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Cool Silver & Slate-Blue Gallery Aesthetic:
+# Surfaces: Obsidian Midnight (#0f1117), Gallery Shadow (#0b0d12), Selection (#1f2633), Cool Slate (#2b313e)
+# Typography: Brushed Silver (#c8cdd8), Moonlit Platinum (#e2e7f0), Muted Slate (#647084)
+# Accents: Starry Slate-Blue (#6e95c9 / #89b4e8), Cool Mist (#7aa8b8 / #9cc4d4), Dusk Violet (#988bb8),
+#          Muted Crimson (#c97b84), Night Sage (#7fa88e), Soft Starlight Ochre (#c4a878)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#6e95c9"
+accent_secondary = "#89b4e8"
+cursor = "#e2e7f0"
+selection = "#1f2633"
+selection_background = "#1f2633"
+selection_foreground = "#e2e7f0"
+muted = "#647084"
+
+# Boot Splash & Login Accents
+splash_accent = "#89b4e8"
+splash_foreground = "#e2e7f0"
+
+# Backgrounds (Obsidian Midnight, Gallery Shadow & Slate Selection)
+background = "#0f1117"
+dark_surface = "#0b0d12"
+dark_background = "#0b0d12"
+darker_background = "#080a0e"
+lighter_background = "#1f2633"
+
+# Foregrounds (Brushed Silver, Moonlit Platinum & Muted Slate)
+foreground = "#c8cdd8"
+dark_foreground = "#647084"
+light_foreground = "#d5dae4"
+bright_foreground = "#e2e7f0"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Brushed Silver -> Starry Slate-Blue -> Cool Mist)
+hyprland_active_border = "rgba(89b4e8ee) rgba(c8cdd8cc) rgba(6e95c9ee) 45deg"
+hyprland_inactive_border = "rgba(2b313ecc)"
+
+# Semantic Colors (Cool Silver & Slate-Blue Gallery — WCAG contrast verified on #0f1117)
+red = "#c97b84"
+green = "#7fa88e"
+yellow = "#c4a878"
+orange = "#c69278"
+blue = "#6e95c9"
+magenta = "#988bb8"
+cyan = "#7aa8b8"
+brown = "#8a7060"
+
+bright_red = "#c97b84"
+bright_green = "#7fa88e"
+bright_yellow = "#c4a878"
+bright_blue = "#89b4e8"
+bright_magenta = "#988bb8"
+bright_cyan = "#9cc4d4"
+
+# Standard 16-Color ANSI Palette
+color0 = "#0f1117"
+color1 = "#c97b84"
+color2 = "#7fa88e"
+color3 = "#c4a878"
+color4 = "#6e95c9"
+color5 = "#988bb8"
+color6 = "#7aa8b8"
+color7 = "#c8cdd8"
+color8 = "#2b313e"
+color9 = "#c97b84"
+color10 = "#7fa88e"
+color11 = "#c4a878"
+color12 = "#89b4e8"
+color13 = "#988bb8"
+color14 = "#9cc4d4"
+color15 = "#e2e7f0"

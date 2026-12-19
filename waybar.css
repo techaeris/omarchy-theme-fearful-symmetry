@@ -1,0 +1,13 @@
+/* Fearful Symmetry — Waybar Palette */
+@define-color background #0f1117;
+@define-color surface #0b0d12;
+@define-color foreground #c8cdd8;
+@define-color bright_foreground #e2e7f0;
+@define-color accent #6e95c9;
+@define-color accent_secondary #89b4e8;
+@define-color cool_mist #9cc4d4;
+@define-color dusk_violet #988bb8;
+@define-color selection #1f2633;
+@define-color muted #647084;
+@define-color critical #c97b84;
+@define-color border #2b313e;

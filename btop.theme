@@ -1,0 +1,96 @@
+# Fearful Symmetry — btop Theme
+# Obsidian Midnight, Brushed Silver, Starry Slate-Blue, Cool Mist & Dusk Violet
+
+# Main background
+theme[main_bg]="#0f1117"
+
+# Main text color
+theme[main_fg]="#c8cdd8"
+
+# Title color for boxes
+theme[title]="#e2e7f0"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#89b4e8"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#1f2633"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#e2e7f0"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#647084"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#c8cdd8"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1f2633"
+
+# Misc colors for processes box
+theme[proc_misc]="#9cc4d4"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#6e95c9"
+theme[mem_box]="#988bb8"
+theme[net_box]="#7aa8b8"
+theme[proc_box]="#7fa88e"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2b313e"
+
+# Temperature graph color (Night Sage -> Soft Starlight Ochre -> Muted Crimson)
+theme[temp_start]="#7fa88e"
+theme[temp_mid]="#c4a878"
+theme[temp_end]="#c97b84"
+
+# CPU graph colors (Cool Mist -> Starry Slate-Blue -> Dusk Violet)
+theme[cpu_start]="#9cc4d4"
+theme[cpu_mid]="#6e95c9"
+theme[cpu_end]="#988bb8"
+
+# Mem/Disk free meter
+theme[free_start]="#7aa8b8"
+theme[free_mid]="#7fa88e"
+theme[free_end]="#9cc4d4"
+
+# Mem/Disk cached meter
+theme[cached_start]="#7aa8b8"
+theme[cached_mid]="#6e95c9"
+theme[cached_end]="#89b4e8"
+
+# Mem/Disk available meter
+theme[available_start]="#89b4e8"
+theme[available_mid]="#c4a878"
+theme[available_end]="#7fa88e"
+
+# Mem/Disk used meter (Soft Starlight Ochre -> Dusk Violet -> Muted Crimson)
+theme[used_start]="#c4a878"
+theme[used_mid]="#988bb8"
+theme[used_end]="#c97b84"
+
+# Download graph colors (Cool Mist -> Slate-Blue -> Starry Blue)
+theme[download_start]="#7aa8b8"
+theme[download_mid]="#6e95c9"
+theme[download_end]="#89b4e8"
+
+# Upload graph colors (Dusk Violet -> Brushed Silver -> Muted Crimson)
+theme[upload_start]="#988bb8"
+theme[upload_mid]="#c8cdd8"
+theme[upload_end]="#c97b84"
+
+# Process box color gradient
+theme[process_start]="#9cc4d4"
+theme[process_mid]="#6e95c9"
+theme[process_end]="#988bb8"
+
+# Graph gradient colors (Obsidian Midnight -> Moonlit Platinum spectrum)
+theme[gradient_color_0]="#0f1117"
+theme[gradient_color_1]="#0b0d12"
+theme[gradient_color_2]="#1f2633"
+theme[gradient_color_3]="#2b313e"
+theme[gradient_color_4]="#6e95c9"
+theme[gradient_color_5]="#89b4e8"
+theme[gradient_color_6]="#9cc4d4"
+theme[gradient_color_7]="#e2e7f0"

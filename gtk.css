@@ -1,0 +1,53 @@
+/* Fearful Symmetry — GTK 3 & GTK 4 Gallery Palette */
+@define-color background #0f1117;
+@define-color surface #0b0d12;
+@define-color selection_slate #1f2633;
+@define-color raised_surface #2b313e;
+@define-color foreground #c8cdd8;
+@define-color bright_foreground #e2e7f0;
+@define-color muted_slate #647084;
+@define-color slate_blue #6e95c9;
+@define-color starry_blue #89b4e8;
+@define-color cool_mist #7aa8b8;
+@define-color bright_mist #9cc4d4;
+@define-color dusk_violet #988bb8;
+@define-color muted_crimson #c97b84;
+@define-color night_sage #7fa88e;
+@define-color starlight_ochre #c4a878;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.80);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @slate_blue;
+@define-color accent_fg_color @background;
+@define-color accent_color @starry_blue;
+@define-color destructive_bg_color @muted_crimson;
+@define-color destructive_fg_color @background;
+@define-color success_bg_color @night_sage;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @starlight_ochre;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @muted_crimson;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_slate;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @muted_slate;
+@define-color borders alpha(@raised_surface, 0.80);
