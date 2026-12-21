@@ -160,6 +160,14 @@ cd omarchy-theme-fearful-symmetry
 omarchy-theme-set fearful-symmetry
 ```
 
+### Using Tern?
+
+This theme works automatically with **[Omarchy for Tern](https://github.com/acrogenesis/tern-omarchy)** by [@acrogenesis](https://github.com/acrogenesis). Install the plugin once inside Tern and it will sync your tabs, sidebar, cursor, selection, and all 16 ANSI colors live whenever you switch Omarchy themes:
+
+```bash
+tern plugin install github.com/acrogenesis/tern-omarchy
+```
+
 ### Bundled Companion Extras
 
 #### 1. `Silver-Gallery` Custom Cursor Pack (XCursor + Hyprcursor)
