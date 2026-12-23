@@ -1,0 +1,44 @@
+# Fearful Symmetry — Starship Prompt
+# Minimal prompt mapped to the Fearful Symmetry palette
+# Palette: Base (#0F1117) | Border (#2B313E) | Muted (#647084) |
+#          Foreground (#C8CDD8) | Accent (#6E95C9) | Critical (#C97B84)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #6E95C9)"
+error_symbol = "[❯](dimmed #647084)"
+
+[directory]
+style = "#647084"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #647084"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#C97B84"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#C8CDD8"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#C8CDD8"
+modified = "[●](#6E95C9) "
+untracked = "[?](#6E95C9) "
+deleted = "[×](#C97B84) "
+conflicted = "[!](#C97B84 bold) "
+staged = "[+](#C8CDD8) "
+renamed = "[»](#C8CDD8) "
+ahead = "[⇡${count}](#C8CDD8) "
+behind = "[⇣${count}](#647084) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#6E95C9) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#647084) "
